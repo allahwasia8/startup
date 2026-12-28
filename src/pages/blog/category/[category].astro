@@ -37,5 +37,6 @@ const allCategories = [...new Set(allPosts.map((post) => post.data.category || '
     headingLevel="h1"
     activeCategory={category}
     newsletterId={`newsletter-email-${category.toLowerCase().replace(/ /g, '-')}`}
+    featuredIsLcp={true}
   />
 </BaseLayout>

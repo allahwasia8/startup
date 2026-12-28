@@ -43,14 +43,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       </section>
 
       <section class="legal-section">
-        <h2>4. User Accounts</h2>
-        <p>Where account registration is available:</p>
-        <ul>
-          <li>You are responsible for maintaining account security.</li>
-          <li>You are responsible for activities conducted through your account.</li>
-          <li>You must notify us immediately of unauthorized access.</li>
-        </ul>
-        <p>We reserve the right to suspend or terminate accounts that violate these Terms.</p>
+        <h2>4. Website Use</h2>
+        <p>UK Startup Flow is a public information website. We currently do not offer user accounts, paid products, or a customer relationship management system.</p>
+        <p>If you submit a form, you are responsible for providing accurate information.</p>
+        <p>We may restrict access for anyone who misuses the Platform.</p>
       </section>
 
       <section class="legal-section">
@@ -88,7 +84,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <li>Misrepresent your identity</li>
           <li>Harvest user data</li>
         </ul>
-        <p>Violation may result in immediate account termination.</p>
+        <p>Violation may result in restricted access to the Platform.</p>
       </section>
 
       <section class="legal-section">
@@ -151,7 +147,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <li>Modify features</li>
           <li>Update content</li>
           <li>Remove services</li>
-          <li>Change pricing</li>
+          <li>Change how the Platform is offered</li>
           <li>Suspend access</li>
         </ul>
         <p>without prior notice.</p>
@@ -249,7 +245,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     text-decoration: none;
   }
 
-  .legal-section a:hover {
-    text-decoration: underline;
+  @media (hover: hover) and (pointer: fine) {
+    .legal-section a:hover {
+      text-decoration: underline;
+    }
   }
 </style>

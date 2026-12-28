@@ -22,6 +22,7 @@ interface Props {
   activeCategory?: string | null;
   showResourcesLink?: boolean;
   newsletterId?: string;
+  featuredIsLcp?: boolean;
 }
 
 const {
@@ -33,6 +34,7 @@ const {
   activeCategory = null,
   showResourcesLink = false,
   newsletterId = 'newsletter-email',
+  featuredIsLcp = false,
 } = Astro.props;
 
 const HeadingTag = headingLevel;
@@ -57,8 +59,8 @@ const HeadingTag = headingLevel;
             class="carousel-featured-img"
             width="810"
             height="410"
-            fetchpriority="high"
-            loading="eager"
+            fetchpriority={featuredIsLcp ? 'high' : undefined}
+            loading={featuredIsLcp ? 'eager' : 'lazy'}
             decoding="async"
           />
         ) : (
@@ -68,8 +70,8 @@ const HeadingTag = headingLevel;
             class="carousel-featured-img"
             width="810"
             height="410"
-            fetchpriority="high"
-            loading="eager"
+            fetchpriority={featuredIsLcp ? 'high' : undefined}
+            loading={featuredIsLcp ? 'eager' : 'lazy'}
             decoding="async"
           />
         )}
@@ -82,7 +84,7 @@ const HeadingTag = headingLevel;
   <div class="blog-container">
     <HeadingTag id="blog-listing-heading" class="section-heading">{heading}</HeadingTag>
 
-    <div class="category-filters">
+    <nav class="category-filters" aria-label="Article categories">
       <a
         href="/"
         class:list={['cat-pill', { active: !activeCategory }]}
@@ -102,11 +104,11 @@ const HeadingTag = headingLevel;
           </a>
         );
       })}
-    </div>
+    </nav>
 
     <div class="blog-grid">
-      {gridPosts.map((post) => (
-        <div class="box-item-wrapper">
+      {gridPosts.map((post, index) => (
+        <div class:list={['box-item-wrapper', { 'is-deferred': index >= 3 }]}>
           <BlogCard
             title={post.data.title}
             excerpt={post.data.excerpt || 'Read more about this topic.'}
@@ -129,20 +131,29 @@ const HeadingTag = headingLevel;
 
 <section class="newsletter-cta">
   <div class="blog-container newsletter-container">
-    <h2 class="newsletter-title">Get our best tips directly in your inbox</h2>
-    <p class="newsletter-subtitle">Join over 200,000 professionals who read our newsletter.</p>
-    <form class="newsletter-form">
+    <h2 class="newsletter-title" id={`${newsletterId}-heading`}>Get our best tips directly in your inbox</h2>
+    <p class="newsletter-subtitle">Get UK startup guides and updates in your inbox.</p>
+    <form class="newsletter-form" name="newsletter" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field" aria-labelledby={`${newsletterId}-heading`}>
+      <input type="hidden" name="form-name" value="newsletter" />
+      <p hidden>
+        <label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+      </p>
       <label class="visually-hidden" for={newsletterId}>Work email</label>
       <input
         id={newsletterId}
         name="email"
         type="email"
         autocomplete="email"
+        autocapitalize="none"
+        autocorrect="off"
+        spellcheck="false"
         placeholder="Enter your work email"
         class="newsletter-input"
         required
+        data-error={`${newsletterId}-error`}
       />
-      <button type="submit" class="btn btn-primary newsletter-submit">Subscribe</button>
+      <span id={`${newsletterId}-error`} class="error-msg">Error: Enter a valid work email.</span>
+      <button type="submit" class="btn btn-primary newsletter-submit" data-sending-label="Sending…">Subscribe</button>
     </form>
   </div>
 </section>

@@ -1,5 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import HeroBackground from '../components/HeroBackground.astro';
 ---
 
 <BaseLayout title="About Us">
@@ -7,7 +8,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     
     <!-- Hero Section -->
     <section class="about-hero">
-      <div class="hero-bg"></div>
+      <HeroBackground />
       <div class="container hero-container">
         <div class="hero-content">
           <span class="section-tag text-red">ABOUT US</span>
@@ -15,7 +16,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
             We exist to power <span class="text-red">extraordinary startups</span> across the UK.
           </h1>
           <p class="hero-subtitle">
-            ukstartupflow.com is your trusted partner for every stage of your startup journey. From idea to scale, we provide the guidance, resources and connections you need to build a successful business in the UK.
+            ukstartupflow.com publishes practical guidance for every stage of a UK startup journey, from the first idea through company setup, tax, and day-to-day admin.
           </p>
           <div class="hero-cta">
             <a href="#mission" class="btn-primary">Our Mission</a>
@@ -36,7 +37,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="mission-grid">
           <div class="mission-card">
             <div class="mission-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"></polygon></svg>
             </div>
             <h3>Empower Founders</h3>
             <p>We equip founders with the knowledge, tools and confidence to succeed.</p>
@@ -45,7 +46,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           
           <div class="mission-card">
             <div class="mission-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
             </div>
             <h3>Trusted Guidance</h3>
             <p>Expert advice and curated resources you can rely on.</p>
@@ -54,7 +55,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
           <div class="mission-card">
             <div class="mission-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
             </div>
             <h3>Fuel Growth</h3>
             <p>Practical support to help startups grow, scale and make an impact.</p>
@@ -63,10 +64,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 
           <div class="mission-card">
             <div class="mission-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M9 15l2 2 4-4"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><path d="M9 15l2 2 4-4"></path></svg>
             </div>
             <h3>Stronger Together</h3>
-            <p>We connect founders, investors, advisors and partners across the UK.</p>
+            <p>We organise guidance so founders can find the next useful step without the noise.</p>
             <div class="card-underline"></div>
           </div>
         </div>
@@ -79,29 +80,29 @@ import BaseLayout from '../layouts/BaseLayout.astro';
         <div class="approach-content">
           <span class="section-tag text-red">OUR APPROACH</span>
           <h2 class="section-title">Practical. Personal. Results-driven.</h2>
-          <p class="approach-desc">We cut through the noise and focus on what matters. Our step-by-step guidance, expert insights and trusted network help you move forward with clarity and confidence.</p>
+          <p class="approach-desc">We cut through the noise and focus on what matters. Our step-by-step guidance and practical explainers help you move forward with clarity and confidence.</p>
           
           <ul class="approach-list">
             <li>
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2242" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2242" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
               <span>Actionable guidance for every stage</span>
             </li>
             <li>
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2242" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2242" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
               <span>Curated tools, templates and resources</span>
             </li>
             <li>
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2242" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
-              <span>Access to experts and a trusted network</span>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2242" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              <span>Clear explanations of official UK processes</span>
             </li>
             <li>
-              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2242" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#0b2242" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
               <span>Focused on real outcomes for your business</span>
             </li>
           </ul>
         </div>
         <div class="approach-visual">
-          <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=2070&auto=format&fit=crop" alt="Team working together" class="approach-img" />
+          <img src="/images/about-team.webp" alt="Team working together around a table" class="approach-img" width="1200" height="800" loading="lazy" decoding="async" />
         </div>
       </div>
     </section>
@@ -111,36 +112,36 @@ import BaseLayout from '../layouts/BaseLayout.astro';
       <div class="container impact-container">
         <div class="impact-header">
           <span class="section-tag text-red">OUR IMPACT</span>
-          <h2 class="impact-title">Supporting startups.<br>Driving impact.</h2>
+          <h2 class="impact-title">What we cover.<br>Clear next steps.</h2>
         </div>
         <div class="impact-stats">
           <div class="stat-item">
             <div class="stat-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"></path><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"></path><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0"></path><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"></path></svg>
             </div>
-            <div class="stat-number">1,000+</div>
-            <div class="stat-label">Startups supported</div>
+            <div class="stat-number">Guides</div>
+            <div class="stat-label">Step-by-step UK startup articles</div>
           </div>
           <div class="stat-item">
             <div class="stat-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
             </div>
-            <div class="stat-number">250+</div>
-            <div class="stat-label">Expert partners</div>
+            <div class="stat-number">Formation</div>
+            <div class="stat-label">Company setup and Companies House</div>
           </div>
           <div class="stat-item">
             <div class="stat-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="12" y1="1" x2="12" y2="23"></line><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path></svg>
             </div>
-            <div class="stat-number">£250M+</div>
-            <div class="stat-label">Funding raised</div>
+            <div class="stat-number">Tax</div>
+            <div class="stat-label">HMRC, VAT, and benefits explainers</div>
           </div>
           <div class="stat-item">
             <div class="stat-icon">
-              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
+              <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><line x1="2" y1="12" x2="22" y2="12"></line><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path></svg>
             </div>
-            <div class="stat-number">50+</div>
-            <div class="stat-label">Industries served</div>
+            <div class="stat-number">Support</div>
+            <div class="stat-label">Practical next steps for founders</div>
           </div>
         </div>
       </div>
@@ -163,18 +164,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     <!-- Trust Banner -->
     <div class="trust-banner">
       <div class="container trust-container">
-        <div class="trust-text">Trusted by founders across the UK</div>
-        <div class="trust-logos">
-          <span class="logo-placeholder">TechRound</span>
-          <span class="logo-separator">|</span>
-          <span class="logo-placeholder">Startups.co.uk</span>
-          <span class="logo-separator">|</span>
-          <span class="logo-placeholder">BUSINESS LDN</span>
-          <span class="logo-separator">|</span>
-          <span class="logo-placeholder">silicon canals</span>
-          <span class="logo-separator">|</span>
-          <span class="logo-placeholder">UKTN</span>
-        </div>
+        <div class="trust-text">Practical UK guides for company formation, tax, benefits, and day-to-day founder admin</div>
       </div>
     </div>
 
@@ -227,8 +217,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     display: inline-block;
   }
 
-  .btn-primary:hover {
-    background-color: #1a365d;
+  @media (hover: hover) and (pointer: fine) {
+    .btn-primary:hover {
+      background-color: #1a365d;
+    }
   }
 
   .btn-secondary {
@@ -244,9 +236,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     display: inline-block;
   }
 
-  .btn-secondary:hover {
-    background-color: #f7fafc;
-    border-color: #0b2242;
+  @media (hover: hover) and (pointer: fine) {
+    .btn-secondary:hover {
+      background-color: #f7fafc;
+      border-color: #0b2242;
+    }
   }
 
   /* Hero Section */
@@ -259,21 +253,26 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     align-items: center;
   }
 
-  .hero-bg {
+  :global(.hero-bg) {
     position: absolute;
     top: 0;
     right: 0;
     bottom: 0;
     width: 55%;
-    background-image: linear-gradient(to right, #f8fbff 0%, rgba(248,251,255,0.8) 20%, transparent 100%), url('/images/london-hero.jpg');
-    background-size: cover;
-    background-position: center right;
     z-index: 1;
     mask-image: linear-gradient(to left, black, transparent);
     -webkit-mask-image: linear-gradient(to left, black, transparent);
   }
+
+  :global(.hero-bg)::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, #f8fbff 0%, rgba(248,251,255,0.8) 20%, transparent 100%);
+    z-index: 1;
+  }
   
-  .hero-bg::after {
+  :global(.hero-bg)::after {
     content: '';
     position: absolute;
     bottom: 5%;
@@ -344,9 +343,11 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     transition: transform 0.2s ease, box-shadow 0.2s ease;
   }
 
-  .mission-card:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 12px 24px rgba(0,0,0,0.04);
+  @media (hover: hover) and (pointer: fine) {
+    .mission-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.04);
+    }
   }
 
   .mission-icon {
@@ -476,7 +477,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
   }
 
   .stat-number {
-    font-size: 36px;
+    font-size: 1.35rem;
     font-weight: 800;
     color: #d6182a;
     margin-bottom: 8px;
@@ -602,7 +603,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     .hero-title {
       font-size: 40px;
     }
-    .hero-bg {
+    :global(.hero-bg) {
       opacity: 0.2;
       width: 100%;
     }

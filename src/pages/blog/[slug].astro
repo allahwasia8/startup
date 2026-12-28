@@ -98,22 +98,30 @@ const schema = {
           </div>
         </div>
         <div class="hero__ctas">
-          <a href="/start-journey" class="cta-button blue-button">Try UK Startup Flow CRM</a>
-          <a href="/contact" class="cta-button cta-button-arrow blue-button button-brand">Contact sales</a>
+          <a href="/start-journey" class="cta-button blue-button">Start Your Journey</a>
+          <a href="/contact" class="cta-button cta-button-arrow blue-button button-brand">Get in Touch</a>
         </div>
         <div class="hero__socials mobile-only">
           <span>Share</span>
-          <a href={shareLinks.facebook} rel="noopener noreferrer" target="_blank">FB</a>
-          <a href={shareLinks.twitter} rel="noopener noreferrer" target="_blank">TW</a>
-          <a href={shareLinks.linkedin} rel="noopener noreferrer" target="_blank">IN</a>
+          <a href={shareLinks.facebook} rel="noopener noreferrer" target="_blank" aria-label="Share on Facebook">FB</a>
+          <a href={shareLinks.twitter} rel="noopener noreferrer" target="_blank" aria-label="Share on X">TW</a>
+          <a href={shareLinks.linkedin} rel="noopener noreferrer" target="_blank" aria-label="Share on LinkedIn">IN</a>
         </div>
       </div>
       <div class="hero__image">
-        {entry.data.image ? (
-          <img src={entry.data.image} alt={entry.data.title} class="hero__featured-img" width="720" height="410" fetchpriority="high" loading="eager" decoding="async" />
-        ) : (
-          <img src="/images/blog/default-featured-image.webp" alt="" class="hero__featured-img" width="720" height="410" fetchpriority="high" loading="eager" decoding="async" />
-        )}
+        <picture>
+          <source media="(min-width: 993px)" srcset={entry.data.image || '/images/blog/default-featured-image.webp'} />
+          <img
+            src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///ywAAAAAAQABAAACAUwAOw=="
+            alt={entry.data.image ? entry.data.title : ''}
+            class="hero__featured-img"
+            width="720"
+            height="410"
+            fetchpriority="high"
+            loading="eager"
+            decoding="async"
+          />
+        </picture>
       </div>
     </div>
   </div>
@@ -152,8 +160,8 @@ const schema = {
           <!-- Sidebar Banner -->
           <div class="scrollspy-banner-img">
             <div class="banner-placeholder">
-              <p>Ready to streamline your workflow?</p>
-              <a href="/start-journey" class="cta-button blue-button">Get Started</a>
+              <p>Ready to take the next step with your UK startup?</p>
+              <a href="/start-journey" class="cta-button blue-button">Start Your Journey</a>
             </div>
           </div>
         </div>
@@ -167,8 +175,8 @@ const schema = {
         <div class="article__author">
           <div class="author-bio-avatar"></div>
           <div class="author-bio-info">
-            <h4>UK Startup Flow Editorial Team</h4>
-            <p>Our team of product experts, researchers, and writers are dedicated to bringing you the latest insights on how to work better, together.</p>
+            <h2>UK Startup Flow Editorial Team</h2>
+            <p>Our editorial team researches UK company formation, tax, benefits, and founder guidance so you can act with clearer next steps.</p>
           </div>
         </div>
 
@@ -329,6 +337,12 @@ const schema = {
     left: 660px; /* Offset to leave space for content */
   }
 
+  .hero__image picture {
+    display: block;
+    width: 100%;
+    height: 100%;
+  }
+
   .hero__image-placeholder {
     width: 100%;
     height: 100%;
@@ -384,8 +398,10 @@ const schema = {
     line-height: 24px;
   }
 
-  .scrollspy-link:hover {
-    color: #006278;
+  @media (hover: hover) and (pointer: fine) {
+    .scrollspy-link:hover {
+      color: #006278;
+    }
   }
 
   .scrollspy-link.active {
@@ -420,8 +436,10 @@ const schema = {
     transition: color 0.2s ease;
   }
 
-  .social-icons a:hover {
-    color: #006278;
+  @media (hover: hover) and (pointer: fine) {
+    .social-icons a:hover {
+      color: #006278;
+    }
   }
 
   .scrollspy-banner-img {
@@ -530,7 +548,7 @@ const schema = {
     flex-shrink: 0;
   }
 
-  .author-bio-info h4 {
+  .author-bio-info h2 {
     font-size: 20px;
     font-weight: 600;
     color: #000000;

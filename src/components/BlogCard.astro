@@ -6,16 +6,17 @@ interface Props {
   category: string;
   slug: string;
   image?: string;
+  priority?: boolean;
 }
 
-const { title, excerpt, date, category, slug, image } = Astro.props;
+const { title, excerpt, date, category, slug, image, priority = false } = Astro.props;
 ---
 <a href={`/blog/${slug}`} class="blog-card">
   <div class="card-image">
     {image ? (
-      <img src={image} alt="" class="card-featured-img" width="432" height="205" loading="lazy" decoding="async" />
+      <img src={image} alt="" class="card-featured-img" width="432" height="205" loading={priority ? 'eager' : 'lazy'} fetchpriority={priority ? 'high' : undefined} decoding="async" />
     ) : (
-      <img src="/images/blog/default-featured-image.webp" alt="" class="card-featured-img" width="432" height="205" loading="lazy" decoding="async" />
+      <img src="/images/blog/default-featured-image.webp" alt="" class="card-featured-img" width="432" height="205" loading={priority ? 'eager' : 'lazy'} fetchpriority={priority ? 'high' : undefined} decoding="async" />
     )}
   </div>
   <div class="card-content">
@@ -41,10 +42,12 @@ const { title, excerpt, date, category, slug, image } = Astro.props;
     color: #000000;
   }
 
-  .blog-card:hover {
-    border-color: #e0e0e0;
-    border-radius: 6px;
-    cursor: pointer;
+  @media (hover: hover) and (pointer: fine) {
+    .blog-card:hover {
+      border-color: #e0e0e0;
+      border-radius: 6px;
+      cursor: pointer;
+    }
   }
 
   .card-image {
@@ -85,8 +88,10 @@ const { title, excerpt, date, category, slug, image } = Astro.props;
     transition: color 0.2s ease;
   }
 
-  .blog-card:hover .category {
-    color: #323338;
+  @media (hover: hover) and (pointer: fine) {
+    .blog-card:hover .category {
+      color: #323338;
+    }
   }
 
   .card-title {

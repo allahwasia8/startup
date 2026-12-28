@@ -40,16 +40,16 @@ const categories = [...new Set(allPosts.map((post) => post.data.category || 'Ins
     <section class="section blog-section">
       <div class="blog-container">
         
-        <div class="category-filters">
-          <a href="/resources" class="cat-pill active">All</a>
+        <nav class="category-filters" aria-label="Article categories">
+          <a href="/resources" class="cat-pill active" aria-current="page">All</a>
           {categories.map(cat => (
             <a href={`/blog/category/${cat.toLowerCase().replace(/ /g, '-')}`} class="cat-pill">{cat}</a>
           ))}
-        </div>
+        </nav>
 
         <div class="blog-grid">
-          {page.data.map((post) => (
-            <div class="box-item-wrapper">
+          {page.data.map((post, index) => (
+            <div class:list={['box-item-wrapper', { 'is-deferred': index >= 3 }]}>
               <BlogCard 
                 title={post.data.title}
                 excerpt={post.data.excerpt || 'Read more about this topic.'}
@@ -57,6 +57,7 @@ const categories = [...new Set(allPosts.map((post) => post.data.category || 'Ins
                 date={post.data.date || 'Recent'}
                 slug={post.id}
                 image={post.data.image}
+                priority={index === 0}
               />
             </div>
           ))}
@@ -70,11 +71,17 @@ const categories = [...new Set(allPosts.map((post) => post.data.category || 'Ins
     <!-- Newsletter CTA -->
     <section class="newsletter-cta">
       <div class="blog-container newsletter-container">
-        <h2 class="newsletter-title">Get our best tips directly in your inbox</h2>
-        <p class="newsletter-subtitle">Join thousands of founders who read our newsletter.</p>
-        <form class="newsletter-form">
-          <input type="email" placeholder="Enter your work email" class="newsletter-input" required />
-          <button type="submit" class="btn btn-submit">Subscribe</button>
+        <h2 class="newsletter-title" id="newsletter-resources-heading">Get our best tips directly in your inbox</h2>
+        <p class="newsletter-subtitle">Get UK startup guides and updates in your inbox.</p>
+        <form class="newsletter-form" name="newsletter" method="POST" action="/thank-you" data-netlify="true" netlify-honeypot="bot-field" aria-labelledby="newsletter-resources-heading">
+          <input type="hidden" name="form-name" value="newsletter" />
+          <p hidden>
+            <label>Leave this field empty <input name="bot-field" tabindex="-1" autocomplete="off" /></label>
+          </p>
+          <label class="visually-hidden" for="newsletter-email-resources">Work email</label>
+          <input id="newsletter-email-resources" name="email" type="email" autocomplete="email" autocapitalize="none" autocorrect="off" spellcheck="false" placeholder="Enter your work email" class="newsletter-input" required data-error="newsletter-email-resources-error" />
+          <span id="newsletter-email-resources-error" class="error-msg">Error: Enter a valid work email.</span>
+          <button type="submit" class="btn btn-submit" data-sending-label="Sending…">Subscribe</button>
         </form>
       </div>
     </section>
@@ -169,8 +176,10 @@ const categories = [...new Set(allPosts.map((post) => post.data.category || 'Ins
     transition: all 0.2s ease;
   }
 
-  .cat-pill:hover {
-    background: #e6e9ef;
+  @media (hover: hover) and (pointer: fine) {
+    .cat-pill:hover {
+      background: #e6e9ef;
+    }
   }
 
   .cat-pill.active {
@@ -188,6 +197,11 @@ const categories = [...new Set(allPosts.map((post) => post.data.category || 'Ins
     width: 100%;
     max-width: 432px;
     justify-self: center;
+  }
+
+  .box-item-wrapper.is-deferred {
+    content-visibility: auto;
+    contain-intrinsic-size: auto 420px;
   }
 
   /* Newsletter CTA */
@@ -219,6 +233,7 @@ const categories = [...new Set(allPosts.map((post) => post.data.category || 'Ins
 
   .newsletter-form {
     display: flex;
+    flex-wrap: wrap;
     gap: 16px;
     justify-content: center;
   }
@@ -232,12 +247,17 @@ const categories = [...new Set(allPosts.map((post) => post.data.category || 'Ins
     color: #2d3748;
     font-size: 16px;
     font-family: inherit;
-    outline: none;
     transition: border-color 0.2s ease;
   }
 
   .newsletter-input:focus {
     border-color: #3182ce;
+  }
+
+  .newsletter-form .error-msg {
+    width: 100%;
+    text-align: start;
+    color: #ffd6d2;
   }
 
   .btn-submit {
@@ -252,8 +272,10 @@ const categories = [...new Set(allPosts.map((post) => post.data.category || 'Ins
     transition: background-color 0.2s ease;
   }
 
-  .btn-submit:hover {
-    background-color: #b51222;
+  @media (hover: hover) and (pointer: fine) {
+    .btn-submit:hover {
+      background-color: #b51222;
+    }
   }
 
   @media (max-width: 992px) {

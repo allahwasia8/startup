@@ -5,13 +5,13 @@
     <div class="footer-grid">
       <div class="footer-brand">
         <a href="/" class="logo">
-          <img src="/images/logo_final_transparent.png" alt="UK Startup Flow" class="logo-image" />
+          <img src="/images/logo_final_transparent.png" alt="UK Startup Flow" class="logo-image" width="180" height="48" loading="lazy" decoding="async" />
         </a>
         <p class="footer-desc">Your trusted partner for starting, growing, and scaling your business in the UK. Discover expert guidance, resources, and insights for UK entrepreneurs.</p>
       </div>
       
       <div class="footer-links">
-        <h4 class="footer-title">Quick Links</h4>
+        <h2 class="footer-title">Quick Links</h2>
         <ul>
           <li><a href="/">Home</a></li>
           <li><a href="/start-journey">Start Your Journey</a></li>
@@ -22,7 +22,7 @@
       </div>
 
       <div class="footer-links">
-        <h4 class="footer-title">Contact Us</h4>
+        <h2 class="footer-title">Contact Us</h2>
         <ul>
           <li><a href="mailto:hello@ukstartupflow.com">hello@ukstartupflow.com</a></li>
           <li><a href="/contact">Support</a></li>
@@ -86,8 +86,10 @@
     font-size: 0.95rem;
   }
 
-  .footer-links a:hover {
-    color: var(--color-primary);
+  @media (hover: hover) and (pointer: fine) {
+    .footer-links a:hover {
+      color: var(--color-primary);
+    }
   }
 
   .footer-bottom {
@@ -111,8 +113,10 @@
     transition: color 0.2s ease;
   }
 
-  .legal-links a:hover {
-    color: var(--color-primary);
+  @media (hover: hover) and (pointer: fine) {
+    .legal-links a:hover {
+      color: var(--color-primary);
+    }
   }
 
   @media (max-width: 768px) {

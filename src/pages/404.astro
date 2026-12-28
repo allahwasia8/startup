@@ -75,8 +75,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     color: #ffffff;
   }
 
-  .btn-primary:hover {
-    background-color: #323338;
+  @media (hover: hover) and (pointer: fine) {
+    .btn-primary:hover {
+      background-color: #323338;
+    }
   }
 
   .btn-secondary {
@@ -85,8 +87,10 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     border: 1px solid #c3c6d4;
   }
 
-  .btn-secondary:hover {
-    border-color: #000000;
+  @media (hover: hover) and (pointer: fine) {
+    .btn-secondary:hover {
+      border-color: #000000;
+    }
   }
 
   @media (max-width: 767px) {

@@ -1,0 +1,22 @@
+---
+interface Props {
+  priority?: boolean;
+}
+
+const { priority = true } = Astro.props;
+---
+
+<div class="hero-bg" aria-hidden="true">
+  <picture>
+    <source srcset="/images/london-hero.webp" type="image/webp" />
+    <img
+      src="/images/london-hero.jpg"
+      alt=""
+      width="1024"
+      height="682"
+      decoding="async"
+      loading={priority ? 'eager' : 'lazy'}
+      fetchpriority={priority ? 'high' : undefined}
+    />
+  </picture>
+</div>

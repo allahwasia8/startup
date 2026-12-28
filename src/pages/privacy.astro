@@ -72,7 +72,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <li>Startup insights</li>
           <li>Funding opportunities</li>
           <li>Growth resources</li>
-          <li>Product updates</li>
+          <li>Site updates</li>
           <li>Event announcements</li>
         </ul>
         <p>You may unsubscribe at any time.</p>
@@ -87,7 +87,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <li>Analyse traffic</li>
           <li>Measure marketing effectiveness</li>
         </ul>
-        <p>By using the Platform, you consent to cookie use as described in our Cookie Policy.</p>
+        <p>This site uses cookies for analytics, advertising, and basic functionality. You can control cookies in your browser settings.</p>
       </section>
 
       <section class="legal-section">
@@ -98,8 +98,7 @@ import BaseLayout from '../layouts/BaseLayout.astro';
           <li>Hosting providers</li>
           <li>Email service providers</li>
           <li>Analytics platforms</li>
-          <li>CRM systems</li>
-          <li>Payment processors</li>
+          <li>Advertising partners</li>
         </ul>
         <p>where necessary to operate the Platform.</p>
       </section>
@@ -243,7 +242,9 @@ import BaseLayout from '../layouts/BaseLayout.astro';
     text-decoration: none;
   }
 
-  .legal-section a:hover {
-    text-decoration: underline;
+  @media (hover: hover) and (pointer: fine) {
+    .legal-section a:hover {
+      text-decoration: underline;
+    }
   }
 </style>

@@ -64,8 +64,10 @@
   transition: color 0.2s ease;
 }
 
-.carousel-read-more:hover {
-  color: #000000;
+@media (hover: hover) and (pointer: fine) {
+  .carousel-read-more:hover {
+    color: #000000;
+  }
 }
 
 .carousel-image {
@@ -114,9 +116,11 @@
   transition: background-color 0.2s ease, color 0.2s ease;
 }
 
-.cat-pill:hover {
-  background: #e6e9ef;
-  color: #323338;
+@media (hover: hover) and (pointer: fine) {
+  .cat-pill:hover {
+    background: #e6e9ef;
+    color: #323338;
+  }
 }
 
 .cat-pill.active {
@@ -134,6 +138,9 @@
   width: 100%;
   max-width: 432px;
   justify-self: center;
+}
+
+.box-item-wrapper.is-deferred {
   content-visibility: auto;
   contain-intrinsic-size: auto 420px;
 }
@@ -183,6 +190,7 @@
 
 .newsletter-form {
   display: flex;
+  flex-wrap: wrap;
   gap: 16px;
   justify-content: center;
 }
@@ -196,12 +204,17 @@
   color: #676879;
   font-size: 16px;
   font-family: inherit;
-  outline: none;
   transition: border-color 0.25s ease-in-out;
 }
 
 .newsletter-input:focus {
   border-color: #6c6cff;
+}
+
+.newsletter-form .error-msg {
+  width: 100%;
+  text-align: start;
+  color: #ffd6d2;
 }
 
 @media (max-width: 992px) {

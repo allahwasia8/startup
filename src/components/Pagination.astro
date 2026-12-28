@@ -56,10 +56,12 @@ const { page } = Astro.props;
     color: #0b2242;
   }
 
-  .page-link:hover:not(.disabled) {
-    border-color: #0b2242;
-    background: #f8fbff;
-    color: #d6182a;
+  @media (hover: hover) and (pointer: fine) {
+    .page-link:hover:not(.disabled) {
+      border-color: #0b2242;
+      background: #f8fbff;
+      color: #d6182a;
+    }
   }
 
   .page-link.disabled {

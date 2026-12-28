@@ -1,8 +1,8 @@
 ---
+import HeroBackground from './HeroBackground.astro';
 ---
 <section class="hero-home">
-  <!-- Background Image Placeholder (To be replaced with actual London image) -->
-  <div class="hero-bg"></div>
+  <HeroBackground />
   
   <div class="container hero-container">
     <div class="hero-content">
@@ -20,19 +20,19 @@
       <div class="hero-features">
         <div class="feature-item">
           <div class="feature-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
           </div>
           <span class="feature-text">Step-by-step<br/>guides</span>
         </div>
         <div class="feature-item">
           <div class="feature-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
           </div>
           <span class="feature-text">Expert<br/>resources</span>
         </div>
         <div class="feature-item">
           <div class="feature-icon">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline></svg>
           </div>
           <span class="feature-text">Scale with<br/>confidence</span>
         </div>
@@ -52,18 +52,7 @@
 
   <div class="trust-banner">
     <div class="container trust-container">
-      <div class="trust-text">Trusted by founders across the UK</div>
-      <div class="trust-logos">
-        <span class="logo-placeholder">TechRound</span>
-        <span class="logo-separator">|</span>
-        <span class="logo-placeholder">Startups.co.uk</span>
-        <span class="logo-separator">|</span>
-        <span class="logo-placeholder">BUSINESS LDN</span>
-        <span class="logo-separator">|</span>
-        <span class="logo-placeholder">silicon canals</span>
-        <span class="logo-separator">|</span>
-        <span class="logo-placeholder">UKTN</span>
-      </div>
+      <div class="trust-text">Practical UK guides for company formation, tax, benefits, and day-to-day founder admin</div>
     </div>
   </div>
 </section>
@@ -74,28 +63,32 @@
     padding: 80px 0 0 0;
     background-color: #f8fbff;
     overflow: hidden;
-    min-height: 700px;
+    min-height: min(700px, 100svh);
     display: flex;
     flex-direction: column;
     justify-content: space-between;
   }
 
-  .hero-bg {
+  :global(.hero-bg) {
     position: absolute;
     top: 0;
     right: 0;
     bottom: 0;
     width: 65%;
-    background-image: linear-gradient(to right, #f8fbff 0%, rgba(248,251,255,0.7) 30%, transparent 100%), url('/images/london-hero.jpg');
-    background-size: cover;
-    background-position: center right;
     z-index: 1;
-    /* Adding a simulated ribbon overlay using gradients */
     mask-image: linear-gradient(to left, black, transparent);
     -webkit-mask-image: linear-gradient(to left, black, transparent);
   }
+
+  :global(.hero-bg)::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to right, #f8fbff 0%, rgba(248,251,255,0.7) 30%, transparent 100%);
+    z-index: 1;
+  }
   
-  .hero-bg::after {
+  :global(.hero-bg)::after {
     content: '';
     position: absolute;
     bottom: 10%;
@@ -198,8 +191,10 @@
     transition: background-color 0.2s ease;
   }
 
-  .btn-primary:hover {
-    background-color: #1a365d;
+  @media (hover: hover) and (pointer: fine) {
+    .btn-primary:hover {
+      background-color: #1a365d;
+    }
   }
 
   .btn-secondary {
@@ -214,9 +209,11 @@
     transition: all 0.2s ease;
   }
 
-  .btn-secondary:hover {
-    background-color: #f7fafc;
-    border-color: #0b2242;
+  @media (hover: hover) and (pointer: fine) {
+    .btn-secondary:hover {
+      background-color: #f7fafc;
+      border-color: #0b2242;
+    }
   }
 
   .hero-note {
@@ -275,7 +272,7 @@
   .logo-placeholder {
     font-size: 16px;
     font-weight: 700;
-    color: #a0aec0;
+    color: #676879;
     text-transform: uppercase;
     letter-spacing: 0.05em;
     font-family: sans-serif;
@@ -289,7 +286,7 @@
     .hero-title {
       font-size: 48px;
     }
-    .hero-bg {
+    :global(.hero-bg) {
       opacity: 0.2;
       width: 100%;
     }

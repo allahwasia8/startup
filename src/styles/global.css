@@ -1,5 +1,94 @@
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('/fonts/poppins-latin-ext-300.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url('/fonts/poppins-latin-300.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/poppins-latin-ext-400.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('/fonts/poppins-latin-400.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/poppins-latin-ext-500.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('/fonts/poppins-latin-500.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/poppins-latin-ext-600.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('/fonts/poppins-latin-600.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/poppins-latin-ext-700.woff2') format('woff2');
+  unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+0304, U+0308, U+0329, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C4, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('/fonts/poppins-latin-700.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
 :root {
-  /* Core Text & Brand Colors */
   --color-primary: #6161ff;
   --color-primary-hover: #595ad4;
   --color-secondary: #00ca72;
@@ -10,16 +99,13 @@
   --color-text-light: #c5c7d0;
   --color-text-inverse: #ffffff;
 
-  /* Backgrounds & Borders */
   --color-bg-main: #ffffff;
   --color-bg-subtle: #f5f6f8;
   --color-bg-surface: #ffffff;
   --color-border: #e6e9ef;
 
-  /* Typography */
   --font-primary: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
-  /* Layout & Sizing */
   --radius-md: 8px;
   --radius-card: 16px;
   --radius-pill: 68px;
@@ -28,6 +114,7 @@
   --shadow-hover: 0 12px 32px rgba(0, 0, 0, 0.15);
 
   --transition-fast: 0.25s ease-in-out;
+  --header-offset: 5.5rem;
 }
 
 * {
@@ -37,6 +124,8 @@
 }
 
 html {
+  overflow-x: clip;
+  -webkit-tap-highlight-color: transparent;
   @media (prefers-reduced-motion: no-preference) {
     scroll-behavior: smooth;
   }
@@ -52,12 +141,14 @@ body {
   line-height: 26px;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  padding-inline: env(safe-area-inset-left) env(safe-area-inset-right);
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: var(--font-primary);
   color: var(--color-text-main);
   margin-bottom: 1rem;
+  scroll-margin-top: var(--header-offset);
 }
 
 h1 {
@@ -91,10 +182,18 @@ a {
   color: var(--color-primary);
   text-decoration: none;
   transition: color var(--transition-fast);
+  touch-action: manipulation;
 }
 
-a:hover {
-  color: var(--color-primary-hover);
+@media (hover: hover) and (pointer: fine) {
+  a:hover {
+    color: var(--color-primary-hover);
+  }
+}
+
+:focus {
+  scroll-margin-top: var(--header-offset);
+  scroll-margin-bottom: 2rem;
 }
 
 :focus-visible {
@@ -105,6 +204,54 @@ a:hover {
 img {
   max-width: 100%;
   height: auto;
+  display: block;
+}
+
+.hero-bg {
+  overflow: hidden;
+}
+
+.hero-bg picture,
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center right;
+}
+
+button,
+.btn,
+.menu-button,
+.cat-pill,
+.page-link {
+  touch-action: manipulation;
+  user-select: none;
+}
+
+input,
+textarea,
+select {
+  font: inherit;
+  font-size: max(1rem, 1em);
+}
+
+input:user-invalid,
+textarea:user-invalid,
+select:user-invalid {
+  border-color: #d93025;
+}
+
+.error-msg {
+  display: none;
+  color: #b42318;
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-block-start: 0.35rem;
+}
+
+:user-invalid ~ .error-msg,
+.field:has(:user-invalid) .error-msg,
+.input-group:has(:user-invalid) .error-msg {
   display: block;
 }
 
@@ -127,16 +274,22 @@ img {
   color: var(--color-text-inverse);
 }
 
-.visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+.visually-hidden:where(:not(:focus-within, :active)) {
+  position: absolute !important;
+  clip-path: inset(50%) !important;
+  overflow: hidden !important;
+  width: 1px !important;
+  height: 1px !important;
+  margin: -1px !important;
+  padding: 0 !important;
+  border: 0 !important;
+  white-space: nowrap !important;
+}
+
+.required-note {
+  font-size: 0.875rem;
+  color: var(--color-text-muted);
+  margin-block-end: 1rem;
 }
 
 .container {
@@ -166,19 +319,10 @@ img {
   color: var(--color-text-inverse);
 }
 
-.btn-primary:hover {
-  background: var(--color-primary-hover);
-  color: var(--color-text-inverse);
-}
-
 .btn-outline {
   background-color: transparent;
   color: var(--color-text-main);
   border: 1px solid var(--color-border);
-}
-
-.btn-outline:hover {
-  background-color: var(--color-bg-subtle);
 }
 
 .card {
@@ -189,8 +333,32 @@ img {
   transition: box-shadow var(--transition-fast);
 }
 
-.card:hover {
-  box-shadow: var(--shadow-hover);
+@media (hover: hover) and (pointer: fine) {
+  .btn-primary:hover {
+    background: var(--color-primary-hover);
+    color: var(--color-text-inverse);
+  }
+
+  .btn-outline:hover {
+    background-color: var(--color-bg-subtle);
+  }
+
+  .card:hover {
+    box-shadow: var(--shadow-hover);
+  }
+}
+
+.btn:active,
+.btn-primary:active,
+.menu-button:active {
+  transform: scale(0.97);
+}
+
+button:disabled,
+.btn:disabled,
+.btn-submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
 }
 
 .section {
@@ -201,10 +369,25 @@ img {
   background-color: var(--color-bg-subtle);
 }
 
-@media (max-width: 768px) {
-  body {
-    font-size: 14px;
+.footer,
+.newsletter-cta,
+.related-articles {
+  content-visibility: auto;
+  contain-intrinsic-size: auto 24rem;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
   }
+}
+
+@media (max-width: 768px) {
   h1 {
     font-size: 2.5rem;
     line-height: 1.2;

@@ -132,11 +132,17 @@ function isCurrent(href: string) {
     color: var(--color-text-main);
     font-weight: 500;
     font-size: 0.95rem;
+    white-space: nowrap;
   }
 
-  .nav-link:hover,
   .nav-link[aria-current="page"] {
     color: var(--color-primary);
+  }
+
+  @media (hover: hover) and (pointer: fine) {
+    .nav-link:hover {
+      color: var(--color-primary);
+    }
   }
 
   .nav-link[aria-current="page"] {
@@ -163,15 +169,18 @@ function isCurrent(href: string) {
     font-weight: 600;
     text-decoration: none;
     transition: background-color 0.2s ease;
+    white-space: nowrap;
   }
 
-  .btn-primary-dark:hover {
-    background-color: #1a365d;
-    color: #ffffff;
+  @media (hover: hover) and (pointer: fine) {
+    .btn-primary-dark:hover {
+      background-color: #1a365d;
+      color: #ffffff;
+    }
   }
 
   /* Wide: inline nav */
-  @media (min-width: 769px) {
+  @media (min-width: 1025px) {
     .site-menu {
       position: static;
       display: flex;
@@ -192,7 +201,7 @@ function isCurrent(href: string) {
   }
 
   /* Narrow: popover nav */
-  @media (max-width: 768px) {
+  @media (max-width: 1024px) {
     .menu-button {
       display: inline-flex;
       anchor-name: --menu-button;
@@ -247,9 +256,13 @@ function isCurrent(href: string) {
 </style>
 
 <script>
+  if (!Object.hasOwn(HTMLElement.prototype, 'popover')) {
+    import('@oddbird/popover-polyfill');
+  }
+
   // Apply popover only when collapsed so the list stays inline on wide screens.
   const menu = document.getElementById('site-menu');
-  const mq = window.matchMedia('(max-width: 768px)');
+  const mq = window.matchMedia('(max-width: 1024px)');
 
   function syncPopover() {
     if (!menu) return;

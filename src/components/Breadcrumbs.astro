@@ -54,9 +54,11 @@ const categorySlug = category.toLowerCase().replace(/ /g, '-');
     transition: color 0.2s;
   }
 
-  .breadcrumbs a:hover {
-    color: #006278;
-    text-decoration: underline;
+  @media (hover: hover) and (pointer: fine) {
+    .breadcrumbs a:hover {
+      color: #006278;
+      text-decoration: underline;
+    }
   }
 
   .breadcrumbs .separator {

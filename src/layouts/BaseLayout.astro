@@ -8,6 +8,7 @@ interface Props {
 	description?: string;
 	ogImage?: string;
 	ogType?: string;
+	noindex?: boolean;
 }
 
 const {
@@ -15,6 +16,7 @@ const {
 	description = "Your trusted partner for starting, growing, and scaling your business in the UK. Discover expert guidance, resources, and insights for UK entrepreneurs.",
 	ogImage = '/images/london-hero.jpg',
 	ogType = 'website',
+	noindex = false,
 } = Astro.props;
 
 const pathname = Astro.url.pathname.replace(/\/$/, '') || '/';
@@ -28,19 +30,17 @@ const fullTitle = `${title} | UK Startup Flow`;
 <html lang="en">
 	<head>
 		<meta charset="UTF-8" />
-		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="theme-color" content="#ffffff" />
 		<meta name="description" content={description} />
+		{noindex && <meta name="robots" content="noindex, nofollow" />}
 		<meta name="generator" content={Astro.generator} />
 		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
 		<link rel="canonical" href={canonicalURL} />
 		<title>{fullTitle}</title>
 
-		<link rel="preconnect" href="https://fonts.googleapis.com" />
-		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-		<link
-			rel="stylesheet"
-			href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap"
-		/>
+		<link rel="preload" href="/fonts/poppins-latin-400.woff2" as="font" type="font/woff2" crossorigin />
+		<link rel="preload" href="/fonts/poppins-latin-700.woff2" as="font" type="font/woff2" crossorigin />
 
 		<meta property="og:type" content={ogType} />
 		<meta property="og:url" content={canonicalURL} />
@@ -58,6 +58,7 @@ const fullTitle = `${title} | UK Startup Flow`;
 			async
 			src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9457208945905981"
 			crossorigin="anonymous"
+			fetchpriority="low"
 		></script>
 
 		<slot name="head" />
@@ -65,7 +66,7 @@ const fullTitle = `${title} | UK Startup Flow`;
 	<body>
 		<a class="skip-link" href="#main-content">Skip to main content</a>
 		<Navbar />
-		<main id="main-content">
+		<main id="main-content" tabindex="-1">
 			<slot />
 		</main>
 		<Footer />
@@ -76,6 +77,10 @@ const fullTitle = `${title} | UK Startup Flow`;
 			function gtag(){dataLayer.push(arguments);}
 			gtag('js', new Date());
 			gtag('config', 'G-752HTTXGXT');
+		</script>
+		<script>
+			import '../scripts/form-a11y.js';
+			import '../scripts/form-submit.js';
 		</script>
 	</body>
 </html>

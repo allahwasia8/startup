@@ -7,6 +7,7 @@ import sitemap from '@astrojs/sitemap';
 export default defineConfig({
   site: 'https://ukstartupflow.com',
   integrations: [sitemap({
+    filter: (page) => !page.includes('/thank-you'),
     serialize(item) {
       if (item.url !== 'https://ukstartupflow.com/') {
         item.url = item.url.replace(/\/$/, '');
